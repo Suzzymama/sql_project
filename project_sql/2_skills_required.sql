@@ -19,6 +19,7 @@ LEFT JOIN company_dim ON company_dim.company_id = jpf.company_id
 WHERE job_title_short like 'Data_Analyst'
       AND salary_year_avg is NOT NULL AND
       job_location = 'Anywhere'
+
 ORDER BY salary_year_avg DESC
 LIMIT 10
 )
@@ -30,5 +31,6 @@ FROM
     top_jobs
 inner JOIN skills_job_dim as sjd on sjd.job_id = top_jobs.job_id 
 inner JOIN skills_dim on skills_dim.skill_id = sjd.skill_id
+
 ORDER BY salary_year_avg DESC
-LIMIT 10
+--LIMIT 10
