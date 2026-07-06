@@ -36,4 +36,4 @@ WHERE job_id IN
    ) -- jobs associated with a skill
 GROUP BY skills
 ORDER BY skill_count DESC
-limit 10;
+limit 5;

@@ -7,7 +7,7 @@
 
 SELECT 
     job_id,
-    job_title_short,
+    job_title,
     salary_year_avg,
     name as company_name,
     job_country

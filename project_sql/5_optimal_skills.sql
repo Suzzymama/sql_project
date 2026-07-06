@@ -19,8 +19,8 @@ salary_year_avg IS NOT NULL
 
 GROUP BY skills
 HAVING count (skills_job_dim.job_id) > 10 -- to remove skill counts that are low even if they have high salaries
-ORDER BY skill_count DESC,  avg_sal DESC
-LIMIT 20;
+ORDER BY skill_count DESC 
+LIMIT 5;
 
 --using CTES
 
@@ -56,5 +56,6 @@ FROM skill_demand AS sdmd
 INNER JOIN skills_dim AS sd
     ON sdmd.skill_id = sd.skill_id
 WHERE sdmd.demand_count >= 10 -- to remove skill counts that are low even if they have high salaries
-ORDER BY sdmd.demand_count DESC, avg_salary DESC;
+ORDER BY sdmd.demand_count DESC, avg_salary DESC
+LIMIT 5;
 
