@@ -68,7 +68,7 @@ Here is the breakdown of the top data analyst jobs in the 2023 job postings:
 - **Diverse Employers**: Companies like AT&T, SmartAsset and Meta are among those offering high salaries for data analyst roles.
 - **Job Title Variety**: There is a high variety of the job title roles, ranging from Data Analyst, to Director of Analytics, showing the different roles and specialisations within the data analyst field.
 
-![Top Paying Jobs](assets\1_top_paying_jobs.png)
+![Top Paying Jobs](project_sql/assets/1_top_paying_jobs.png)
 
 ***The results for this query was exported as a csv file and visualised using Bar Chart on Microsoft Excel***
 
@@ -110,7 +110,7 @@ Here is the summary of the query;
 - **Python** follows closely with a count of 7
 - **Tableau** is also sought after with a count of 6. Other skills such as **R**, **Excel**, **Snowflake** and **Pandas** show varying degrees of demand.
 
-![Skills Required](assets/2_skills_required.png)
+![Skills Required](project_sql/assets/2_skills_required.png)
 ***Visualised using Excel Bar Chart***
 
 ### 3. Most in-demand Skills
@@ -264,7 +264,7 @@ LIMIT 5;
 Here are the insights from this query:
 - **SQL** and Excel have the highest demand, but lesser salary associated with these skills when compared to **Python, R and Tableau**.
 
-![Optimal Skills for Data Analyst jobs](assets/5_optimal_skills.png)
+![Optimal Skills for Data Analyst jobs](project_sql/assets/5_optimal_skills.png)
 ***Scatter Plot Showing The Optimal Skills***
 
 | Rank | Skill   | Average Salary (USD) | Demand Count |
